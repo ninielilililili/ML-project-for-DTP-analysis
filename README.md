@@ -2,7 +2,7 @@
 - Python
 - Pandas
 - Scikit-learn
-- Matplotlib
+- streamlit
 
 ## Dataset
 data set is from ARCGis
@@ -11,6 +11,7 @@ data set is from ARCGis
 - Data cleaning
 - Visualization
 - ML prediction
+- time series made with streamlit
 
 ## Results
 Accuracy, insights, charts, etc.
